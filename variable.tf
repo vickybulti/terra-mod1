@@ -1,0 +1,3 @@
+variable "instname" {
+type = string
+}
